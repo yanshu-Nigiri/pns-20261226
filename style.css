@@ -1,0 +1,22 @@
+#logo {
+    width: 5%;
+    height: auto;
+}
+
+.logo {
+    display: flex;
+}
+
+.syasin {
+    width: 50%;
+    height: auto;
+}
+
+.syasin-tate {
+    width: 20%;
+    height: auto;
+}
+
+.sakebi {
+    font-size: 400%;
+}
